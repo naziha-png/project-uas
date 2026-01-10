@@ -1,12 +1,9 @@
-Nama        : Naziha Raiqi Aribino
-NIM         : 312510232
-Kelas       : TI. 25. A2
-Mata Kuliah : Pengantar Pemrograman
-Dosen       : (Isi nama dosen)
-Jenis Tugas : Project UAS
-
 # Project UAS Pengantar Pemrograman
 ## Program Kasir Sederhana Menggunakan Python (OOP & Modular)
+Nama: Naziha Raiqi Aribino  
+Kelas: TI. 25. A2  
+NIM: 312510232  
+Mata Kuliah: Pengantar Pemrograman
 
 ## Video Dokumentasi dan Demo Program 📌📌📌
 https://youtu.be/KIBc5iFMVpg?si=4L5rTLySW6o2Po8T
@@ -15,11 +12,11 @@ https://youtu.be/KIBc5iFMVpg?si=4L5rTLySW6o2Po8T
 Program ini merupakan program kasir sederhana yang dibuat menggunakan bahasa pemrograman Python. Program ini bertujuan untuk membantu proses perhitungan transaksi pembelian dengan menerima input data barang dari pengguna, melakukan validasi input, menghitung subtotal dan total belanja, serta menampilkan hasil dalam bentuk tabel sederhana pada terminal. Program ini dibuat untuk memenuhi Tugas UAS Mata Kuliah Bahasa Pemrograman dengan menerapkan konsep Object Oriented Programming (OOP), modular programming, serta validasi input menggunakan exception.
 
 ## Struktur Folder dan File
-project_kasir/
-├── data.py        (class data barang)
-├── process.py     (class proses / logika program)
-├── view.py        (class tampilan output)
-└── main.py        (program utama)
+project-uas/<br>
+├── class_data.py        (class data barang)<bR>
+├── class_process.py     (class proses / logika program)<BR>
+├── class_view.py        (class tampilan output)<br>
+└── main.py        (program utama)<br>
 
 ## Penjelasan Class
 Class Barang pada file data.py berfungsi sebagai class data yang menyimpan informasi barang berupa nama, harga, dan jumlah beli. Class ini memiliki method subtotal() untuk menghitung total harga per barang.
